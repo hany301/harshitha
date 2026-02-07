@@ -1,0 +1,20 @@
+
+
+
+
+
+ WAP to move all the special characters to the end of the string
+	input:- 'hello@#hi&'
+   output:- 'hellohi@#&'
+
+
+
+<script>
+    let str = "hello@#hi&";
+
+let letters = str.replace(/[^a-zA-Z]/g, "");
+let special = str.replace(/[a-zA-Z]/g, "");
+
+console.log(letters + special);
+
+</script>

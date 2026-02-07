@@ -1,0 +1,20 @@
+ 
+ 
+ . WAP to print Account number
+   input:- '12345678987'
+   output:- '12*******87'
+ 
+ 
+ 
+ 
+ <script>
+    let acc = "12345678987";
+
+let result =
+  acc.slice(0, 2) +
+  "*".repeat(acc.length - 4) +
+  acc.slice(-2);
+
+console.log(result);
+
+</script>
